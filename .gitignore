@@ -2,22 +2,33 @@
 __pycache__/
 *.pyc
 *.pyo
-
-# Virtual environment
-venv/
+*.pyd
 env/
-.venv/
+venv/
+ENV/
+.env
 
-# Model files
-*.pkl
+# Jupyter
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+
+# Data and models (do not commit large files)
+data/
 *.h5
+*.pkl
+*.pt
+*.ckpt
 
-# Streamlit cache
-.streamlit/
-
-# VS Code
+# IDE
 .vscode/
+.idea/
 
-# Data (optional)
-data/*.csv
+# OS
+.DS_Store
+Thumbs.db
 
+# pipenv / poetry
+Pipfile.lock
+poetry.lock
